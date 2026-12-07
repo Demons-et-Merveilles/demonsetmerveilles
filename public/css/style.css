@@ -381,6 +381,10 @@ a:hover {
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
+img.miniature {
+    max-width: 60%;
+    max-height : 300px;
+}
 .button:hover, button:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 16px rgba(201, 162, 74, 0.5);
